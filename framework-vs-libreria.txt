@@ -1,0 +1,14 @@
+
+
+
+
+Librería:
+
+- Es un conjunto de funciones y codigo ya creado previamente para usarse en diferentes proyectos
+- Codigo de tercero o propio
+
+Node.js -> NPM -> Gestor de paquetes 
+
+
+Framework: 
+- Es un conjunto de herramientas y metodologías para desarrollar y solucionar problemas especificos o generales en distintos proyectos

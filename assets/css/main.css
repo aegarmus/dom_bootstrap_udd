@@ -1,0 +1,15 @@
+/* @import url(../bootstrap-5.3.8-dist/bootstrap.min.css) */
+
+.bg-purple {
+    background-color: #952595;
+}
+
+.contenedor-ejemplo {
+    padding: 3rem;
+    background-color: aliceblue;
+    border-radius: 15px;
+}
+
+.fondo-verde {
+    background-color: #25a995;
+}
